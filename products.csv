@@ -1,0 +1,16 @@
+product_id,product_name,category,unit_price
+P001,Laptop,Electronics,85000
+P002,Mouse,Electronics,2500
+P003,Keyboard,Electronics,6500
+P004,Monitor,Electronics,35000
+P005,Desk Chair,Furniture,18000
+P006,Desk,Furniture,42000
+P007,Bookshelf,Furniture,15000
+P008,Notebook,Stationery,500
+P009,Pen Set,Stationery,1200
+P010,Printer,Electronics,28000
+P011,USB Cable,Electronics,800
+P012,Webcam,Electronics,8500
+P013,Lamp,Furniture,5500
+P014,File Cabinet,Furniture,22000
+P015,Whiteboard,Stationery,8000
